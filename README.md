@@ -5,7 +5,7 @@
 ![Idioma](https://img.shields.io/badge/idioma-Portugu%C3%AAs%20(BR)-009c3b)
 ![Plataforma](https://img.shields.io/badge/plataforma-PlayStation%202-003791)
 ![Versão do jogo](https://img.shields.io/badge/vers%C3%A3o%20do%20jogo-USA%20(NTSC--U)-555)
-![Release](https://img.shields.io/github/v/release/0xdhx0/star-ocean-3-ps2-ptbr?include_prereleases&label=patch)
+![Release](https://img.shields.io/github/v/release/dhverso/star-ocean-3-ps2-ptbr?include_prereleases&label=patch)
 ![Uso](https://img.shields.io/badge/uso-n%C3%A3o--comercial-c0392b)
 
 Tradução de fã do **Star Ocean: Till the End of Time** (PlayStation 2, versão americana), nos **dois discos**.
@@ -130,7 +130,7 @@ lugar do jogo e, se puder, mande um print. Toda correção de português também
 
 ## 🙏 Créditos
 
-- **Tradução, revisão e ferramentas:** [0xdhx0](https://github.com/0xdhx0).
+- **Tradução, revisão e ferramentas:** [DHverso](https://github.com/dhverso).
 - **Engenharia reversa do formato do disco:** baseada no
   [Star-Ocean-3-ps2-research-toolkit](https://github.com/Starocean101/Star-Ocean-3-ps2-research-toolkit).
 - **Fontes livres (licença OFL)** usadas nas imagens: Arimo, Anton, Chakra Petch, Cinzel, Crimson Text, Exo 2, M PLUS 1p, Orbitron, Quicksand, Rubik,
