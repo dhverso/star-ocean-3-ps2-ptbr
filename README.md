@@ -131,6 +131,7 @@ lugar do jogo e, se puder, mande um print. Toda correção de português também
 ## 🙏 Créditos
 
 - **Tradução, revisão e ferramentas:** [DHverso](https://github.com/dhverso).
+- **Acompanhe o DHverso:** [site](https://dhverso.com.br), [YouTube](https://www.youtube.com/@dhversobr) e [X](https://x.com/dhverso).
 - **Engenharia reversa do formato do disco:** baseada no
   [Star-Ocean-3-ps2-research-toolkit](https://github.com/Starocean101/Star-Ocean-3-ps2-research-toolkit).
 - **Fontes livres (licença OFL)** usadas nas imagens: Arimo, Anton, Chakra Petch, Cinzel, Crimson Text, Exo 2, M PLUS 1p, Orbitron, Quicksand, Rubik,
