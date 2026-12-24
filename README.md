@@ -38,17 +38,17 @@ dois discos e um guia `LEIA-ME.txt`. Como instalar: veja **💾 Instalação** a
 | Parte | Disco 1 | Disco 2 | Cobertura |
 |---|---|---|---|
 | Diálogos e cenas (falas) | 42.676 | 40.893 | 100% |
-| Menus, itens, habilidades, criação, Dicionário, Modo Batalha, sistema | 27.778 | 27.845 | 100% |
+| Menus, itens, habilidades, inimigos, criação, Dicionário, Modo Batalha, sistema | 28.394 | 28.461 | 100% |
 | Imagens com texto (título, configurações, batalha, Oficina, avisos) | 17 texturas | as mesmas | 100% das encontradas |
 
-*As contagens incluem textos repetidos em vários lugares do jogo. Em textos diferentes, são cerca de 22 mil por disco.*
+*As contagens incluem textos repetidos em vários lugares do jogo. Em textos diferentes, são cerca de 21 mil por disco.*
 
 - **Contexto da história:** cada fala foi revisada sabendo em que ponto da aventura está, quem está falando e o que
   cada personagem já sabe. Quando o inglês faz piada ou trocadilho, a piada foi refeita em português.
 - **Cada personagem fala do seu jeito:** o Albel é arrogante e chama todo mundo de verme, o Roger é moleque e se diz
   "homem de verdade", a Nel é formal e contida, o Cliff é debochado, a Peppita é falante, a Maria é direta.
 - **Acentos e cedilha** desenhados na fonte do jogo (á, ã, ç, é, ê, õ…), além de ‘ º ª.
-- **Medidas no lugar:** cada caixa de diálogo foi conferida pixel a pixel para o texto caber no espaço original.
+- **Medidas no lugar:** as falas foram medidas por programa, com a fonte do jogo, para caber nas caixas originais.
 - **Glossário único:** naves no feminino ("a Diplo"), termos padronizados, nomes de itens e golpes vindos de uma lista
   mestre conferida com guias do jogo.
 - **Textos desenhados em letras do próprio jogo** refeitos no mesmo estilo: rótulos de menu (Nv, PV, PM, ATQ…), os sete
@@ -76,8 +76,9 @@ dois discos e um guia `LEIA-ME.txt`. Como instalar: veja **💾 Instalação** a
 | "Dolby Pro Logic II", logotipos e copyright | Marcas registradas. |
 | Escrita alienígena e rótulos decorativos dos cenários | Fazem parte da arte do jogo. |
 
-**Ainda falta (não é de propósito):** algumas placas desenhadas nos cenários. Se encontrar outra coisa em inglês, abra
-uma issue.
+**Ainda falta (não é de propósito):** algumas placas desenhadas nos cenários e dois avisos do leitor de disco que só
+aparecem na luta ("The disc tray is open." e "Loading data from disc."). Se encontrar outra coisa em inglês, abra uma
+issue.
 
 ## 💿 O que você precisa
 
@@ -96,7 +97,7 @@ Você precisa das suas **próprias ISOs** da versão americana (NTSC-U). **Este 
    - **🪟 Windows:** abra o [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher). Em *Original file*,
      escolha a **cópia** da ISO; em *XDelta patch*, o `.xdelta` do mesmo disco. Depois clique em *Apply patch*.
      O Delta Patcher grava o resultado **por cima** do arquivo escolhido, por isso use a cópia.
-   - **🐧 Linux/macOS:**
+   - **🐧 Linux/macOS** (xdelta3; no Mac, `brew install xdelta`):
      ```
      xdelta3 -d -s "Star Ocean - Till the End of Time (USA) (Disc 1).iso" SO3_PTBR_Disco1.xdelta SO3_PTBR_Disco1.iso
      xdelta3 -d -s "Star Ocean - Till the End of Time (USA) (Disc 2).iso" SO3_PTBR_Disco2.xdelta SO3_PTBR_Disco2.iso
@@ -111,7 +112,7 @@ sempre aplicado na ISO original, nunca numa ISO já traduzida). **Para voltar ao
 
 - Baixe os patches **só pela página de [Releases](../../releases) deste repositório**.
 - Confira os patches com o `SHA256SUMS.txt` do pacote (Windows: `certutil -hashfile SO3_PTBR_Disco1.xdelta SHA256`;
-  Linux/macOS: `sha256sum -c SHA256SUMS.txt`).
+  Linux: `sha256sum -c SHA256SUMS.txt`; macOS: `shasum -a 256 -c SHA256SUMS.txt`).
 - Faça backup do seu cartão de memória antes de jogar (no PCSX2, o `Mcd001.ps2` da pasta `memcards`).
 
 ## ❓ Não funcionou?
@@ -120,7 +121,7 @@ sempre aplicado na ISO original, nunca numa ISO já traduzida). **Para voltar ao
 |---|---|
 | O Delta Patcher dá erro de checksum ou "source file" | A ISO não é a americana original 1:1 (ou já foi traduzida antes). Confira o CRC32/SHA-1 da tabela acima. |
 | Textos misturados (parte em inglês, parte em português) depois de atualizar | Você carregou um *save state* feito com a versão anterior. Reinicie o jogo e continue pelo save do cartão de memória. |
-| O disco 2 não é aceito na troca de disco | Aplique o patch do disco 2 na ISO do **disco 2**, da mesma versão do patch usada no disco 1. |
+| O jogo pede o disco 2 e não continua | Confira se a ISO escolhida na troca é mesmo a do **disco 2**. Use a mesma versão do patch nos dois discos. |
 | Tela preta ou travamento | Abra uma issue informando onde aconteceu. |
 
 ## 🐞 Achou um erro?
@@ -138,8 +139,8 @@ lugar do jogo e, se puder, mande um print. Toda correção de português também
   Russo One, Saira e Tinos.
 
 **Como foi feita:** a tradução usou ferramentas de IA. Todos os diálogos foram revisados com o contexto da história e o
-jeito de falar de cada personagem, conferidos pixel a pixel para caber nas caixas e testados no PCSX2. Se achar uma
-frase estranha, abra uma [issue](../../issues), porque toda sugestão ajuda.
+jeito de falar de cada personagem, e medidos por programa para caber nas caixas. O jogo traduzido foi testado no PCSX2,
+mas nem todas as falas foram vistas na tela. Se achar uma frase estranha, abra uma [issue](../../issues), porque toda sugestão ajuda.
 
 ## ⚖️ Aviso legal e uso
 
