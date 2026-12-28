@@ -1,4 +1,4 @@
-![Star Ocean: Till the End of Time — Tradução PT-BR](imagens/banner.png)
+![Star Ocean: Till the End of Time — Tradução PT-BR](imagens/banner_v2.png)
 
 # 🌌 Star Ocean: Till the End of Time (PS2) — Tradução PT-BR
 
