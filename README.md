@@ -21,12 +21,10 @@ monstros, lugares, Dicionário e imagens com texto em português.
 
 | | |
 |---|---|
-| ![Tela de título](imagens/fotos/01.jpg) | ![Menu principal](imagens/fotos/02.jpg) |
-| Tela de título | Menu principal |
-| ![Status do Fayt](imagens/fotos/03.jpg) | ![Conversa com a Peppita](imagens/fotos/04.jpg) |
-| Status do Fayt | Conversa com a Peppita |
-| ![Golpe especial na batalha](imagens/fotos/05_golpe.jpg) | ![Resultados da batalha](imagens/fotos/06_resultados.jpg) |
-| Golpe especial na batalha | Resultados da batalha |
+| ![Tela de título](imagens/fotos/01.jpg) | ![Conversa com a Peppita](imagens/fotos/04.jpg) |
+| Tela de título | Conversa com a Peppita |
+| ![Menu principal](imagens/fotos/02.jpg) | ![Golpe especial na batalha](imagens/fotos/05_golpe.jpg) |
+| Menu principal | Golpe especial na batalha |
 
 ## 📥 Download
 
