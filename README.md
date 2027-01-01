@@ -12,7 +12,7 @@ Tradução de fã do **Star Ocean: Till the End of Time** (PlayStation 2, versã
 **Tradução completa para o português do Brasil**, com menus, história, diálogos, golpes, magias (Simbologia), itens,
 monstros, lugares, Dicionário e imagens com texto em português.
 
-*Feita por fãs, para fãs. Gratuita, sem fins lucrativos e sem nenhuma ligação com a Square Enix ou a tri-Ace
+*Feita por fãs, para fãs. Sem fins lucrativos e sem nenhuma ligação com a Square Enix ou a tri-Ace
 (veja o aviso legal no fim desta página).*
 
 > ✅ O jogo inteiro está traduzido, nos dois discos. Se achar algum problema, abra uma [issue](../../issues).
@@ -59,7 +59,7 @@ dois discos e um guia `LEIA-ME.txt`. Como instalar: veja **💾 Instalação** a
 - **Itens:** *Philosopher's Stone → Pedra Filosofal · Quad Scanner → Escâner Quádruplo · Mythril Mesh → Malha de Mitril*.
 - **Monstros e nomes-trocadilho:** *Cockatrice → Cocatriz · Battlecopter → Batalhicóptero · Sootie → Fuliginho*.
 - **Lugares:** os nomes próprios ficam (Peterny, Airyglyph, Arkives); o resto vai para o português
-  (*Castle Aquaria → Castelo Aquaria · Moonbase → Base Lunar · Kirlsa Training Facility → Centro de Treino de Kirlsa*).
+  (*Castle Aquaria → Castelo de Aquaria · Moonbase → Base Lunar · Kirlsa Training Facility → Centro de Treino de Kirlsa*).
 
 ## 🚫 O que não foi traduzido (de propósito)
 
@@ -142,7 +142,7 @@ mas nem todas as falas foram vistas na tela. Se achar uma frase estranha, abra u
 
 ## ⚖️ Aviso legal e uso
 
-- Esta é uma **tradução feita por fãs, para fãs**, **gratuita** e **sem fins lucrativos**.
+- Esta é uma **tradução feita por fãs, para fãs** e **sem fins lucrativos**.
 - **Não temos nenhuma ligação** com a Square Enix, a tri-Ace ou qualquer outra empresa envolvida no jogo. O projeto não
   é oficial, nem aprovado ou apoiado por elas.
 - *Star Ocean: Till the End of Time* e todos os nomes, marcas e personagens pertencem aos seus donos
